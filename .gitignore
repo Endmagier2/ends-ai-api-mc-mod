@@ -1,0 +1,12 @@
+@"
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+run/
+run-data/
+logs/
+"@ | Out-File -Encoding utf8 .gitignore
