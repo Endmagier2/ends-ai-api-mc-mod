@@ -1,0 +1,15 @@
+# Gradle & Build-Ordner
+.gradle/
+build/
+out/
+
+# IntelliJ IDEA Dateien
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Minecraft Test-Umgebung (enthält deine Config mit API-Key und Test-Welten!)
+run/
+run-data/
+logs/
